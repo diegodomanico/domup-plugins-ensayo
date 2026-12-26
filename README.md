@@ -1,1 +1,1 @@
-Repo de ensayo. Tienda Inventada Zeta.
+Repo de ensayo.
