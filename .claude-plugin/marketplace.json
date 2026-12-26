@@ -1,0 +1,12 @@
+{
+  "name": "domup-ensayo",
+  "owner": { "name": "Ensayo" },
+  "plugins": [
+    {
+      "name": "plugin-ensayo",
+      "source": "./plugins/plugin-ensayo",
+      "description": "Plugin de prueba. No hace nada.",
+      "version": "1.0.0"
+    }
+  ]
+}
